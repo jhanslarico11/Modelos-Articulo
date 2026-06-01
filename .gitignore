@@ -1,0 +1,30 @@
+# Entornos virtuales de Python
+violence_detection/venv/
+venv/
+.venv/
+
+# Cache de Python
+__pycache__/
+*.pyc
+
+# Datasets de ShanghaiTech (Videos y Frames extraídos)
+training_videos/
+testing_videos/
+training_frames/
+testing_frames/
+training_vol/
+testing_vol/
+
+# Bloquear cualquier subcarpeta pesada dentro de tu código
+violence_detection/testing_frames/
+violence_detection/testing_videos/
+violence_detection/testing_vol/
+violence_detection/training_frames/
+violence_detection/training_videos/
+violence_detection/training_vol/
+
+# Pesos de Deep Learning y modelos guardados (.pt)
+*.pt
+*.pth
+violence_detection/results/*.pt
+violence_detection/results/*.pth

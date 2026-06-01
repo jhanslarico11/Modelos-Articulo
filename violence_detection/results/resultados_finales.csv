@@ -1,0 +1,7 @@
+Modelo,Dataset,AUC,Precision,Recall,F1,FPR
+SVM+HOG,RealViolence,0.9539,0.8663,0.8901,0.878,0.1147
+CNN+LSTM,RealViolence,0.9948,0.9474,0.989,0.9677,0.0459
+AE+Clasif,RealViolence,0.8261,0.709,0.7363,0.7224,0.2523
+Two-Stream,RealViolence,0.9964,0.9476,0.9945,0.9705,0.0459
+TimeSformer,RealViolence,0.9975,0.9622,0.978,0.97,0.0321
+

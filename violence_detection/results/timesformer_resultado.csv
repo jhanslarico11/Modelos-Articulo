@@ -1,0 +1,2 @@
+Modelo,Dataset,AUC,Precision,Recall,F1,FPR
+TimeSformer,RealViolence,0.9975,0.9622,0.978,0.97,0.0321
